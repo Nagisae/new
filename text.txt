@@ -15,6 +15,9 @@ def e_sign(p,el,d,m,r):
     return v1
 p=int(input())
 el=int(input())
+d=int(input())
+m=int(input())
+r=int(input())
 
 vl=e_sign(p,el,d,m,r)
 print(vl)
