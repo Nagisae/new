@@ -1,0 +1,20 @@
+def mod_exp(base, exponent,modulus):
+    result=1
+    base=base%modulus
+    while exponent:
+        if(exponent%2)==1:
+            result=(result*base)%modulus
+        exponent=exponent>>1
+        base=(base*base)%modulus
+    return result
+def e_sign(p,el,d,m,r):
+    e2=mod_exp(el,d,p)
+    s2=mod_exp(el,r,p)
+    s2=((m-d*sl)%(p-1))*mod_exp(r,p-2,p-1)%(p-1)
+    v1=mod_exp(el,m,p)
+    return v1
+p=int(input())
+el=int(input())
+
+vl=e_sign(p,el,d,m,r)
+print(vl)
