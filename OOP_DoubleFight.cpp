@@ -1,6 +1,7 @@
 ﻿#include <iostream>
 using namespace std;
-//new branch 
+//new branch to main
+//add tick
 class n2d
 {
 protected:
